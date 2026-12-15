@@ -1,0 +1,34 @@
+version: 2
+
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "04:00"
+      timezone: Africa/Algiers
+    open-pull-requests-limit: 5
+    labels:
+      - dependencies
+    groups:
+      # Group weekly npm updates together so cross-dependencies (like Vite and React) don't break.
+      npm-dependencies:
+        patterns:
+          - "*"
+    ignore:
+      # Hold typescript major updates until typescript-eslint adds support for TS 7+
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    labels:
+      - dependencies
+      - ci
+    groups:
+      actions:
+        patterns:
+          - "*"
