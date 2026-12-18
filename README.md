@@ -25,6 +25,15 @@ and total before dispatch. The courier collects payment on delivery.
 5. Set the store name to **Boutique 911**. Replace sample products and contact
    details, then verify shipping rates, size guides and return terms.
 
+### Local Supabase with Docker Desktop
+
+With Docker Desktop running, use `npx supabase start` from this directory
+instead of creating a hosted project. The configuration uses Supabase CLI v3
+(`[local_smtp]` for the test inbox). Run `npx supabase status` to find the
+local API URL and publishable key. Use `openstore-dz` as the project ID.
+On first setup, run [the schema](supabase/schema.sql) in the
+[local Studio SQL editor](http://127.0.0.1:54323) before starting the shop.
+
 ## Before launch
 
 Run `npm run check` for type checking, lint, tests, dependency checks and the
