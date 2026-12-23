@@ -1,6 +1,6 @@
 import { useI18n } from "@/lib/i18n-context";
 
-const REPO_URL = "https://github.com/Meykiio/openstore-dz";
+const REPO_URL = "https://github.com/youcefamar/911store";
 
 /** True on the public reference shop only. Forks leave `VITE_DEMO_MODE` unset. */
 export const isDemoShop = import.meta.env.VITE_DEMO_MODE === "true";

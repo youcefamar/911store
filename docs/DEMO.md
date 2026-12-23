@@ -1,4 +1,4 @@
-# Previewing Boutique 911
+# Previewing 911store
 
 Use a separate Supabase test project with sample products. Follow the
 [setup instructions](../README.md), then set `VITE_DEMO_MODE=true` in

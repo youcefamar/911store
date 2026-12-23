@@ -3,7 +3,7 @@
 Universal engineering rules for any project: web app, mobile app, API, CLI, library, script, data or ML pipeline, automation.
 Read this file at the start of every session and follow it on every task.
 
-> See AGENTS.md and docs/PROJECT.md for Boutique 911 project guidance.
+> See AGENTS.md and docs/PROJECT.md for 911store project guidance.
 
 ## How to use this file
 

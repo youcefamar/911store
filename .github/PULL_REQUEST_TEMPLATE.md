@@ -1,7 +1,7 @@
 <!--
 Thanks for contributing. Keep this short and concrete.
 
-Boutique 911 targets people who are not developers. "Shop owner cannot log in"
+911store targets people who are not developers. "Shop owner cannot log in"
 is a far more useful report than "auth flow broken".
 -->
 

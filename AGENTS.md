@@ -1,4 +1,4 @@
-# Boutique 911 development instructions
+# 911store development instructions
 
 Build for Algerian clothing shoppers and the staff who manage orders.
 Use English for engineering discussions. Keep Arabic as the primary

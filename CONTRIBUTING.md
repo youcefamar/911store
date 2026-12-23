@@ -1,62 +1,28 @@
-# Contributing to Boutique 911
+# Contributing to 911store
 
-Start with [local setup](README.md). Use a dedicated test database.
-For storefront changes, check Arabic, French and English on mobile.
-For catalogue changes, check size guides, colour selection and stock.
+Follow the [setup guide](README.md#run-locally) with a dedicated test database.
+Read the [project instructions](AGENTS.md) and [design decisions](docs/DECISIONS.md)
+before making changes.
 
-## Before you open a pull request
+## Before opening a pull request
 
-```bash
-npm run check
-```
+- Keep each change focused. Use a conventional commit such as
+  `fix(checkout): keep delivery fee visible`.
+- Run `npm run check` before every commit. It covers types, lint, unit tests,
+  unused code and the production build.
+- For storefront changes, check mobile layouts in Arabic, French and English
+  in both themes. Run [browser tests](e2e/README.md) against the built app.
+- For catalogue changes, check size charts, recommendations, colours and stock.
+  For orders, verify the confirmation queue, risk indicators and refusal protection.
+- Make database changes in [schema.sql](supabase/schema.sql). Follow the
+  [database checks](docs/DATABASE.md#verify-a-schema-change) and run
+  `npx supabase db advisors`.
 
-This runs typecheck, lint, unit tests, a dead-code scan and a production build. All must
-pass. If you touch the database, also run:
+Keep credentials and customer records out of commits and screenshots.
+Report vulnerabilities [privately](SECURITY.md).
 
-```bash
-npx supabase db advisors
-```
+## License
 
-## Rules that are not negotiable
+Contributions use [AGPL-3.0-only](LICENSE).
 
-- Max 250 lines per file, 120 per function. ESLint enforces it.
-- Never commit `.env` files, API tokens, or database credentials.
-- Database changes go in `supabase/schema.sql`, never through the Supabase console.
-- If you touch layout, check Arabic RTL and both themes.
-- Prices are computed on the server. Never trust a price from the browser.
-- The platform never holds a shop owner's money. Do not propose a feature that makes it.
-
-## Commit messages
-
-```
-feat(orders): add refusal reason field
-fix(checkout): keep delivery fee visible after submit
-docs(setup): clarify the Docker path in the README prompt
-refactor: split OrderRow out of OrderList
-test: cover the delivery fee calculator
-```
-
-## Database changes
-
-`supabase/schema.sql` is the single source of truth. There are no migration files by
-design, so that a shop owner can install with one paste.
-
-- Read the existing schema before changing it.
-- Every new table needs Row Level Security **and** a base `GRANT`. PostgREST checks
-  grants before policies; without the grant you get a 401 that looks like a policy bug.
-- Every policy needs a `WITH CHECK` clause, or a row can be updated into someone else's
-  ownership.
-- Wrap policy function calls in `(select fn())` so they evaluate once per statement
-  instead of once per row.
-
-## Reporting security issues
-
-Do not open a public issue. See `SECURITY.md`.
-
-## Licence
-
-Contributions are accepted under AGPL-3.0-only, the same licence as the project.
-
-## Copyright notice
-
-© 2026 Sifeddine Mebarki. See [LICENSE](LICENSE).
+© 2026 Sifeddine Mebarki.

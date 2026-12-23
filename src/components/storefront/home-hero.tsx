@@ -18,7 +18,7 @@ export function HomeHero({
   products: CatalogueProduct[];
 }) {
   const { t, locale } = useI18n();
-  const name = settings?.name?.trim() || "BOUTIQUE 911";
+  const name = settings?.name?.trim() || "911store";
   const tagline = (locale === "ar" ? settings?.tagline : settings?.tagline_fr)?.trim();
 
   return (

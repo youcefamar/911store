@@ -1,18 +1,8 @@
 ---
 version: alpha
-name: Boutique 911
+name: 911store
 description: |
-  Boutique 911 embodies refined luxury through minimalist elegance. The design
-  system prioritizes whitespace, sophisticated typography, and restrained colour
-  to create an aspirational yet approachable boutique aesthetic. A nearly
-  monochromatic palette of deep black (#0D0D0D), pure white, and warm greys
-  establishes an editorial quality reminiscent of high-end fashion and
-  jewellery. Decorative gradients with ultra-fine opacity layers (ranging from
-  0.02 to 0.4) add subtle depth without visual noise. The typeface pairing of
-  Cormorant Garamond for display and headings with Inter for body text creates a
-  bridge between classical luxury and contemporary functionality. Every layout
-  element—buttons, cards, navigation—adopts sharp corners (0px), reinforcing a
-  contemporary, cut-glass precision that rejects ornament.
+  911store uses a monochrome catalogue, large product photos and Arabic-first typography.
 colors:
   primary: "#0D0D0D"
   canvas: "#FFFFFF"
@@ -333,7 +323,7 @@ coverage:
   semanticRampDeclared: false
 ---
 
-# Boutique 911 design system
+# 911store design system
 
 ```yaml
 tokens:
@@ -512,20 +502,9 @@ tokens:
     modal: 9999
 ```
 
-## 1. Visual Theme & Atmosphere
+## 1. Visual direction
 
-Boutique 911 embodies refined luxury through minimalist elegance. The design system prioritizes whitespace, sophisticated typography, and restrained colour to create an aspirational yet approachable boutique aesthetic. A nearly monochromatic palette of deep black (`{colors.primary}` — `#0D0D0D`), pure white, and warm greys establishes an editorial quality reminiscent of high-end fashion and jewellery. Decorative gradients with ultra-fine opacity layers (ranging from 0.02 to 0.4) add subtle depth without visual noise. The typeface pairing of Cormorant Garamond for display and headings with Inter for body text creates a bridge between classical luxury and contemporary functionality. Every layout element—buttons, cards, navigation—adopts sharp corners (`{rounded.none}` — `0px`), reinforcing a contemporary, cut-glass precision that rejects ornament.
-
-**Key Characteristics**
-
-- Monochromatic brand identity with black (`#0D0D0D`) as the primary ink and accent
-- Extensive use of neutral whites and greys with hairline borders (`{colors.hairline}` — `#EBEBEB`)
-- Cormorant Garamond headlines with generous letter-spacing (up to `25.2px` on `{typography.display-xl}`)
-- Sharp, geometric corners across all interactive and container components
-- Layered micro-shadows and barely-there gradients for optical depth without weight
-- High-contrast typography hierarchy spanning `10px` to `72px`
-- Whitespace-driven layouts with large section gaps (`{spacing.section}` — `40px`, `{spacing.band}` — `48px`)
-- Refined, editorial mood—every detail intentional, nothing decorative without purpose
+Use a monochrome palette and generous space around clothing photos. Keep the cart visible on small screens. Preserve Arabic line height and left-to-right prices inside right-to-left text. See [storefront styles](../src/styles.css).
 
 ## 2. Color Palette & Roles
 

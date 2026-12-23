@@ -20,7 +20,7 @@ export function SiteHeader() {
   const { data: settings } = useStoreSettings();
   const [menuOpen, setMenuOpen] = useState(false);
 
-  const storeName = settings?.name?.trim() || "Boutique 911";
+  const storeName = settings?.name?.trim() || "911store";
 
   const links = [
     { to: "/catalogue", label: t("nav.shop") },

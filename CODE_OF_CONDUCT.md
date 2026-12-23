@@ -29,7 +29,7 @@ Behaviour that is not acceptable:
 
 ## Enforcement
 
-Report unacceptable behaviour privately to the Boutique 911 maintainer.
+Report unacceptable behaviour privately to the 911store maintainer.
 
 Reports are handled confidentially. Maintainers who do not follow this code of conduct
 may be removed from the project.

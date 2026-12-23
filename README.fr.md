@@ -1,8 +1,8 @@
-# Boutique 911
+# 911store
 
 [العربية](README.ar.md) · [English](README.md)
 
-Boutique 911 est une boutique de vêtements en Algérie. Choisissez une couleur,
+911store est une boutique de vêtements en Algérie. Choisissez une couleur,
 consultez le guide des tailles et sélectionnez la livraison à domicile ou le
 retrait en agence. Le paiement se fait à la réception.
 
@@ -18,7 +18,7 @@ Installez les dépendances avec `npm ci`. Appliquez le [schéma](supabase/schema
 dans un projet Supabase dédié et copiez `.env.example` vers `.env`. Renseignez
 les paramètres Supabase, puis lancez `npm run dev`. Ouvrez immédiatement
 [la configuration](http://localhost:8080/setup) pour créer le compte propriétaire.
-Désactivez ensuite les inscriptions publiques. Indiquez **Boutique 911** comme
+Désactivez ensuite les inscriptions publiques. Indiquez **911store** comme
 nom de boutique et vérifiez les tarifs de livraison.
 
 [Déploiement](docs/DEPLOY.md) · [Sécurité](SECURITY.md) · [Licence](LICENSE)

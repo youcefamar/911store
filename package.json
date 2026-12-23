@@ -1,18 +1,18 @@
 {
-  "name": "openstore-dz",
+  "name": "911store",
   "private": false,
   "version": "0.1.0",
   "type": "module",
   "license": "AGPL-3.0-only",
   "author": "Sifeddine Mebarki",
-  "description": "Free, self-hosted e-commerce for Algerian businesses. Arabic RTL first, cash on delivery, agent-installed.",
-  "homepage": "https://github.com/Meykiio/openstore-dz#readme",
+  "description": "Arabic-first clothing storefront and order dashboard for Algeria, with size recommendations and cash-on-delivery confirmation.",
+  "homepage": "https://github.com/youcefamar/911store#readme",
   "bugs": {
-    "url": "https://github.com/Meykiio/openstore-dz/issues"
+    "url": "https://github.com/youcefamar/911store/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Meykiio/openstore-dz.git"
+    "url": "git+https://github.com/youcefamar/911store.git"
   },
   "engines": {
     "node": ">=20.19.0"

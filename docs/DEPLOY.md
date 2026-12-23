@@ -1,4 +1,4 @@
-# Deploying Boutique 911
+# Deploying 911store
 
 Use separate Supabase projects for preview and production.
 
@@ -16,7 +16,6 @@ This produces `.vercel/output/` using the Vercel Build Output API:
 └── functions/__server.func/index.mjs    the Nitro SSR entry
 ```
 
-That is a Node 20+ runtime. The same output works on Vercel, Netlify, or a VPS.
 
 ## Vercel
 
@@ -41,8 +40,7 @@ Development:
 | `GUEPEX_API_TOKEN`              | **server** | from your Guepex dashboard. Never prefix with `VITE_` |
 | `GUEPEX_WEBHOOK_SECRET`         | **server** | from your Guepex webhook dashboard                    |
 
-A variable with no `VITE_` prefix never reaches the browser. If a secret ever appears in
-browser code, rotate it immediately. See `SECURITY.md`.
+Keep private credentials in their server environments. Rotate exposed credentials immediately. See `SECURITY.md`.
 
 ### Claim the shop immediately
 
@@ -82,27 +80,14 @@ logic is ever removed, the webhook is disabled **silently** and delivery updates
 stop arriving. It is load-bearing; leave it in place. See
 `docs/skills/yalidine-integration/references/webhooks-reference.md`.
 
-## Netlify or a VPS
-
-The build output is plain Node. On any Node 20+ host:
-
-```bash
-npm ci
-npm run build
-node .vercel/output/functions/__server.func/index.mjs
-```
-
-with the same environment variables set. No adapter required.
-
 ## Backups
 
-Supabase free tier does not give you point-in-time restore. Before you take real orders:
+Before taking orders, choose a backup strategy.
 
 1. Turn on daily backups in Supabase → Database → Backups, or
 2. Run `supabase db dump` on a schedule and store the dump somewhere off-platform.
 
-An untested backup is not a backup. Restore it into a scratch project and confirm your
-products and orders are there. Sprint 10 includes exactly this.
+Restore a backup into an isolated project and verify the products and orders.
 
 ## Rollback
 
@@ -120,7 +105,7 @@ Before changing `schema.sql` on a live shop, take a backup first.
 - [ ] `npm run check` passes in CI
 - [ ] The shop is claimed at `/setup` by its real owner
 - [ ] A test order completes end to end on a real phone
-- [ ] Guepex webhook verified with a real parcel (`?subscribe=1&crc_token=test123`)
+- [ ] Guepex webhook verified with a delivery event
 - [ ] Email confirmation turned **on**
 - [ ] HTTPS on, domain configured, Supabase Auth URLs updated
 - [ ] Legal disclosures from Law 18-05 Article 11 filled in and published

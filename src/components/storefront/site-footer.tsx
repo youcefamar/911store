@@ -44,7 +44,7 @@ export function SiteFooter() {
       <div className="container-page grid gap-8 py-12 sm:grid-cols-2 lg:grid-cols-3">
         <div className="flex flex-col gap-2">
           <p className="font-display text-xl font-normal tracking-wide text-white">
-            {settings?.name ?? "Boutique 911"}
+            {settings?.name ?? "911store"}
           </p>
           {tagline && <p className="text-sm text-neutral-400">{tagline}</p>}
           {description && <p className="max-w-sm text-sm text-neutral-400">{description}</p>}

@@ -61,7 +61,7 @@ common reason a correctly configured export appears to do nothing.
 
 ```javascript
 /**
- * Boutique 911 order receiver.
+ * 911store order receiver.
  *
  * Writes each order into this spreadsheet, upserting on the order id so that a
  * status change updates the existing row rather than adding a duplicate.

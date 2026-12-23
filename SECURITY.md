@@ -2,9 +2,9 @@
 
 ## Reporting a vulnerability
 
-Report vulnerabilities privately to the Boutique 911 maintainer. Include steps to reproduce the issue and its impact. Omit credentials and customer data.
+Report vulnerabilities privately to the 911store maintainer. Include steps to reproduce the issue and its impact. Omit credentials and customer data.
 
-## What Boutique 911 does and does not protect
+## What 911store does and does not protect
 
 **Does**
 
@@ -21,7 +21,7 @@ Report vulnerabilities privately to the Boutique 911 maintainer. Include steps t
 
 - Protect against a shop owner with a compromised admin account. That account can do
   anything an owner can, by design.
-- Keep the shop owner's money safe, because Boutique 911 never holds it. The courier
+- Keep the shop owner's money safe, because 911store never holds it. The courier
   collects cash from the buyer.
 - Provide a refund mechanism. Cash on delivery means a refusal is the refund.
 
@@ -44,6 +44,6 @@ designed to help you publish the disclosures Law 18-05 requires, but the obligat
 yours. See `docs/DATABASE.md` for the exact fields, and note that this is not legal
 advice.
 
-Loi 25-11 of 24 July 2025 applies to the personal data Boutique 911 stores: customer name,
+Loi 25-11 of 24 July 2025 applies to the personal data 911store stores: customer name,
 phone number and delivery address. It requires a processing register and an automated
 processing log, and notification to the ANPDP within 5 days of a breach.

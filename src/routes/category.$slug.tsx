@@ -19,9 +19,9 @@ export const Route = createFileRoute("/category/$slug")({
   },
   head: ({ loaderData, match }) => {
     const category = loaderData?.category;
-    if (!category) return { meta: [{ title: "OpenStore DZ" }] };
+    if (!category) return { meta: [{ title: "911store" }] };
     const name = localized(match.context.locale, category.name, category.name_fr);
-    const title = `${name} | OpenStore DZ`;
+    const title = `${name} | 911store`;
     const description = category.description?.trim() || title;
     return {
       meta: [

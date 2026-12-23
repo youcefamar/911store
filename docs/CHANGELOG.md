@@ -1,4 +1,9 @@
-# Boutique 911 changelog
+# 911store changelog
+
+## Unreleased
+
+- Updated the 911store name, repository links and storefront defaults.
+- Added a guide to checkout, sizing and order confirmation in the source code.
 
 ## 2026-12-15
 

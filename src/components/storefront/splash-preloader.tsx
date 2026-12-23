@@ -11,7 +11,7 @@ export function SplashPreloader({ storeName }: { storeName?: string | null }) {
   const [fading, setFading] = useState(false);
   const [percent, setPercent] = useState(0);
 
-  const name = storeName?.trim() || "BOUTIQUE 911";
+  const name = storeName?.trim() || "911store";
   const initial = name.slice(0, 3).toUpperCase();
 
   useEffect(() => {

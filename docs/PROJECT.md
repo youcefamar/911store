@@ -1,6 +1,6 @@
-# Boutique 911
+# 911store
 
-Boutique 911 runs one clothing catalogue, one dashboard and one database.
+911store runs one clothing catalogue, one dashboard and one database.
 Arabic is the default language. The shop also supports French and English.
 
 ## Customer journey

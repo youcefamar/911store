@@ -39,7 +39,7 @@ export const Route = createFileRoute("/")({
     const ar = match.context.locale === "ar";
     const name = s?.name?.trim();
     const tagline = (ar ? s?.tagline : s?.tagline_fr)?.trim();
-    const title = name ? `${name}${tagline ? ` — ${tagline}` : ""}` : "Boutique 911";
+    const title = name ? `${name}${tagline ? ` — ${tagline}` : ""}` : "911store";
     const description =
       (ar ? s?.description : s?.description_fr)?.trim() ||
       (ar
@@ -70,7 +70,7 @@ function Home() {
   if (configProblem) {
     return (
       <main className="container-page flex min-h-dvh flex-col items-center justify-center gap-6 py-20 text-center">
-        <h1 className="font-display text-3xl font-semibold">{settings?.name ?? "Boutique 911"}</h1>
+        <h1 className="font-display text-3xl font-semibold">{settings?.name ?? "911store"}</h1>
         <SetupCheck />
       </main>
     );
@@ -129,7 +129,7 @@ function Home() {
       <CategoryStrip />
       <PromoBand threshold={settings?.free_shipping_threshold ?? 0} />
       <ReviewWall />
-      <ClosingCta storeName={settings?.name ?? "Boutique 911"} />
+      <ClosingCta storeName={settings?.name ?? "911store"} />
     </StoreLayout>
   );
 }
